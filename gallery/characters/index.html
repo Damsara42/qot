@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Characters Gallery - Queen of Tears</title>
+    <meta name="description" content="Character-focused gallery with pictures, wallpapers, and edits for Queen of Tears.">
+    
+    <!-- CDN Libraries -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="https://cdn.plyr.io/3.7.8/plyr.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="/" class="nav__logo">
+                <span>Queen of Tears</span>
+            </a>
+            
+            <ul class="nav__menu">
+                <li><a href="/">Home</a></li>
+                <li><a href="/actors/">Cast</a></li>
+                <li><a href="/characters/hae-in.html">Characters</a></li>
+                <li><a href="/ost/">OST</a></li>
+                <li><a href="/clips/">Clips</a></li>
+                <li><a href="/gallery/aesthetic/">Gallery</a></li>
+                <li><a href="/edits/">Edits</a></li>
+            </ul>
+            
+            <div class="nav__actions">
+                <button class="nav__search" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.3-4.3"></path>
+                    </svg>
+                </button>
+                
+                <button class="nav__theme-toggle" aria-label="Toggle dark mode">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    </svg>
+                </button>
+                
+                <a href="/edits/" class="btn btn--primary">Submit Edit</a>
+                
+                <button class="nav__hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero__background">
+            <div class="hero__overlay"></div>
+        </div>
+        
+        <div class="hero__content container" data-aos="fade-up">
+            <h1 class="hero__title">Characters Gallery</h1>
+            <p class="hero__tagline">Dedicated galleries for Hong Hae-in and Baek Hyun-woo</p>
+        </div>
+    </section>
+
+    <!-- Character Tabs -->
+    <section class="section">
+        <div class="container">
+            <div class="tabs" data-aos="fade-up">
+                <div class="tabs__header">
+                    <button class="tabs__btn active" data-tab="hae-in">Hong Hae-in</button>
+                    <button class="tabs__btn" data-tab="hyun-woo">Baek Hyun-woo</button>
+                    <button class="tabs__btn" data-tab="together">Together</button>
+                </div>
+
+                <!-- Hae-in Gallery -->
+                <div class="tabs__content active" id="hae-in">
+                    <h3 class="section__title">Hong Hae-in Gallery</h3>
+                    
+                    <!-- Wallpapers -->
+                    <div class="section">
+                        <h4>Desktop Wallpapers</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1920x1080/1e293b/64748b?text=Hae-in+Wallpaper+1" class="glightbox" data-glightbox="title: Hae-in Elegant Wallpaper; description: Desktop wallpaper featuring Hong Hae-in">
+                                    <img src="https://via.placeholder.com/400x225/1e293b/64748b?text=Hae-in+Wallpaper+1" alt="Hae-in elegant wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Elegant Portrait • 1920x1080</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1920x1080/1e293b/64748b?text=Hae-in+Wallpaper+2" class="glightbox" data-glightbox="title: Hae-in Professional Wallpaper; description: Corporate style wallpaper">
+                                    <img src="https://via.placeholder.com/400x225/1e293b/64748b?text=Hae-in+Wallpaper+2" alt="Hae-in professional wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Professional Look • 1920x1080</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phone Wallpapers -->
+                    <div class="section">
+                        <h4>Phone Wallpapers</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1080x1920/1e293b/64748b?text=Hae-in+Phone+1" class="glightbox" data-glightbox="title: Hae-in Phone Wallpaper; description: Mobile wallpaper portrait orientation">
+                                    <img src="https://via.placeholder.com/300x400/1e293b/64748b?text=Hae-in+Phone+1" alt="Hae-in phone wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Portrait Style • 1080x1920</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1080x1920/1e293b/64748b?text=Hae-in+Phone+2" class="glightbox" data-glightbox="title: Hae-in Casual Phone Wallpaper; description: Casual style mobile wallpaper">
+                                    <img src="https://via.placeholder.com/300x400/1e293b/64748b?text=Hae-in+Phone+2" alt="Hae-in casual phone wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Casual Moment • 1080x1920</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Character Stills -->
+                    <div class="section">
+                        <h4>Character Stills</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/800x1000/1e293b/64748b?text=Hae-in+Still+1" class="glightbox" data-glightbox="title: Hae-in Character Still; description: Official character still">
+                                    <img src="https://via.placeholder.com/400x500/1e293b/64748b?text=Hae-in+Still+1" alt="Hae-in character still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Official Still • Source: tvN</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1000x800/1e293b/64748b?text=Hae-in+Still+2" class="glightbox" data-glightbox="title: Hae-in Emotional Still; description: Emotional scene still">
+                                    <img src="https://via.placeholder.com/500x400/1e293b/64748b?text=Hae-in+Still+2" alt="Hae-in emotional still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Emotional Scene • Source: Netflix</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hyun-woo Gallery -->
+                <div class="tabs__content" id="hyun-woo">
+                    <h3 class="section__title">Baek Hyun-woo Gallery</h3>
+                    
+                    <!-- Wallpapers -->
+                    <div class="section">
+                        <h4>Desktop Wallpapers</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1920x1080/1e293b/64748b?text=Hyun-woo+Wallpaper+1" class="glightbox" data-glightbox="title: Hyun-woo Professional Wallpaper; description: Desktop wallpaper featuring Baek Hyun-woo">
+                                    <img src="https://via.placeholder.com/400x225/1e293b/64748b?text=Hyun-woo+Wallpaper+1" alt="Hyun-woo professional wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Professional Look • 1920x1080</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1920x1080/1e293b/64748b?text=Hyun-woo+Wallpaper+2" class="glightbox" data-glightbox="title: Hyun-woo Emotional Wallpaper; description: Emotional moment wallpaper">
+                                    <img src="https://via.placeholder.com/400x225/1e293b/64748b?text=Hyun-woo+Wallpaper+2" alt="Hyun-woo emotional wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Emotional Moment • 1920x1080</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Phone Wallpapers -->
+                    <div class="section">
+                        <h4>Phone Wallpapers</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1080x1920/1e293b/64748b?text=Hyun-woo+Phone+1" class="glightbox" data-glightbox="title: Hyun-woo Phone Wallpaper; description: Mobile wallpaper portrait orientation">
+                                    <img src="https://via.placeholder.com/300x400/1e293b/64748b?text=Hyun-woo+Phone+1" alt="Hyun-woo phone wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Portrait Style • 1080x1920</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1080x1920/1e293b/64748b?text=Hyun-woo+Phone+2" class="glightbox" data-glightbox="title: Hyun-woo Casual Phone Wallpaper; description: Casual style mobile wallpaper">
+                                    <img src="https://via.placeholder.com/300x400/1e293b/64748b?text=Hyun-woo+Phone+2" alt="Hyun-woo casual phone wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Casual Moment • 1080x1920</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Character Stills -->
+                    <div class="section">
+                        <h4>Character Stills</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/800x1000/1e293b/64748b?text=Hyun-woo+Still+1" class="glightbox" data-glightbox="title: Hyun-woo Character Still; description: Official character still">
+                                    <img src="https://via.placeholder.com/400x500/1e293b/64748b?text=Hyun-woo+Still+1" alt="Hyun-woo character still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Official Still • Source: tvN</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1000x800/1e293b/64748b?text=Hyun-woo+Still+2" class="glightbox" data-glightbox="title: Hyun-woo Emotional Still; description: Emotional scene still">
+                                    <img src="https://via.placeholder.com/500x400/1e293b/64748b?text=Hyun-woo+Still+2" alt="Hyun-woo emotional still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Supportive Moment • Source: Netflix</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Together Gallery -->
+                <div class="tabs__content" id="together">
+                    <h3 class="section__title">Hae-in & Hyun-woo Together</h3>
+                    
+                    <!-- Couple Wallpapers -->
+                    <div class="section">
+                        <h4>Couple Wallpapers</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1920x1080/1e293b/64748b?text=Couple+Wallpaper+1" class="glightbox" data-glightbox="title: Romantic Couple Wallpaper; description: Desktop wallpaper featuring both characters">
+                                    <img src="https://via.placeholder.com/400x225/1e293b/64748b?text=Couple+Wallpaper+1" alt="Couple romantic wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Romantic Moment • 1920x1080</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1920x1080/1e293b/64748b?text=Couple+Wallpaper+2" class="glightbox" data-glightbox="title: Emotional Couple Wallpaper; description: Emotional scene wallpaper">
+                                    <img src="https://via.placeholder.com/400x225/1e293b/64748b?text=Couple+Wallpaper+2" alt="Couple emotional wallpaper" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Emotional Scene • 1920x1080</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Couple Stills -->
+                    <div class="section">
+                        <h4>Couple Stills</h4>
+                        <div class="gallery-grid">
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1000x800/1e293b/64748b?text=Couple+Still+1" class="glightbox" data-glightbox="title: Couple Official Still; description: Official couple still">
+                                    <img src="https://via.placeholder.com/500x400/1e293b/64748b?text=Couple+Still+1" alt="Couple official still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Official Still • Source: tvN</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/800x1000/1e293b/64748b?text=Couple+Still+2" class="glightbox" data-glightbox="title: Couple Emotional Still; description: Emotional couple moment">
+                                    <img src="https://via.placeholder.com/400x500/1e293b/64748b?text=Couple+Still+2" alt="Couple emotional still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Emotional Moment • Source: Netflix</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/1000x600/1e293b/64748b?text=Couple+Still+3" class="glightbox" data-glightbox="title: Couple Happy Still; description: Happy couple moment">
+                                    <img src="https://via.placeholder.com/500x300/1e293b/64748b?text=Couple+Still+3" alt="Couple happy still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Happy Moment • Source: tvN</p>
+                                </div>
+                            </div>
+                            <div class="gallery-item">
+                                <a href="https://via.placeholder.com/600x1000/1e293b/64748b?text=Couple+Still+4" class="glightbox" data-glightbox="title: Couple Intimate Still; description: Intimate couple scene">
+                                    <img src="https://via.placeholder.com/300x500/1e293b/64748b?text=Couple+Still+4" alt="Couple intimate still" loading="lazy">
+                                </a>
+                                <div class="gallery-item__overlay">
+                                    <p>Intimate Scene • Source: Netflix</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <div class="footer__info">
+                    <h3 class="footer__title">Queen of Tears Fan Space</h3>
+                    <p class="footer__description">
+                        An unofficial fan site dedicated to the 2024 K-drama Queen of Tears. 
+                        All content is used under fair use for fan appreciation purposes.
+                    </p>
+                </div>
+                
+                <div class="footer__links">
+                    <div class="footer__section">
+                        <h4 class="footer__section-title">Explore</h4>
+                        <ul class="footer__list">
+                            <li><a href="/">Home</a></li>
+                            <li><a href="/actors/">Cast</a></li>
+                            <li><a href="/characters/hae-in.html">Characters</a></li>
+                            <li><a href="/ost/">OST</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h4 class="footer__section-title">Media</h4>
+                        <ul class="footer__list">
+                            <li><a href="/clips/">Clips</a></li>
+                            <li><a href="/gallery/aesthetic/">Gallery</a></li>
+                            <li><a href="/edits/">Fan Edits</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer__section">
+                        <h4 class="footer__section-title">Resources</h4>
+                        <ul class="footer__list">
+                            <li><a href="https://www.netflix.com/title/81707950" target="_blank">Netflix</a></li>
+                            <li><a href="https://en.wikipedia.org/wiki/Queen_of_Tears" target="_blank">Wikipedia</a></li>
+                            <li><a href="https://twitter.com/search?q=%23QueenOfTears" target="_blank">#QueenOfTears</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer__bottom">
+                <p class="footer__copyright">
+                    &copy; 2024 Queen of Tears Fan Space. This is an unofficial fan site. 
+                    Queen of Tears is &copy; tvN & Netflix.
+                </p>
+                
+                <div class="footer__social">
+                    <a href="#" aria-label="Twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="Instagram">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                        </svg>
+                    </a>
+                    <a href="#" aria-label="YouTube">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.33z"/>
+                            <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Search Modal -->
+    <div class="modal" id="search-modal">
+        <div class="modal__overlay"></div>
+        <div class="modal__content modal__content--search">
+            <button class="modal__close" aria-label="Close modal">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="search">
+                <input type="text" class="search__input" placeholder="Search actors, clips, edits...">
+                <div class="search__results">
+                    <!-- Search results will be populated by JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CDN Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="https://cdn.plyr.io/3.7.8/plyr.polyfilled.js"></script>
+    <script src="https://cdn.jsdelivr.net/gh/mcstudios/glightbox/dist/js/glightbox.min.js"></script>
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="/js/main.js"></script>
+    
+    <!-- Tab functionality -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const tabButtons = document.querySelectorAll('.tabs__btn');
+            const tabContents = document.querySelectorAll('.tabs__content');
+            
+            tabButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const tabId = this.getAttribute('data-tab');
+                    
+                    // Remove active class from all buttons and contents
+                    tabButtons.forEach(btn => btn.classList.remove('active'));
+                    tabContents.forEach(content => content.classList.remove('active'));
+                    
+                    // Add active class to clicked button and corresponding content
+                    this.classList.add('active');
+                    document.getElementById(tabId).classList.add('active');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
